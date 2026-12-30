@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2256-minimum-average-difference](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2256-minimum-average-difference/) | Medium |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/0496-next-greater-element-i/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/1357-apply-discount-every-n-orders/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -243,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/0168-excel-sheet-column-title/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
@@ -363,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2225-find-players-with-zero-or-one-losses](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/2225-find-players-with-zero-or-one-losses/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KavyaGupta023/LeetCode-Solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Least Common Multiple
