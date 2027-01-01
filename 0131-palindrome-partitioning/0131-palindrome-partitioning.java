@@ -11,6 +11,7 @@ class Solution {
     public void func(String s,int i,List<String> list,List<List<String>> ans){
         if(i==s.length()){
             ans.add(new ArrayList<>(list));
+            return;
         }
        for(int j=i;j<s.length();j++){
         if(palindrome(s,i,j)){
